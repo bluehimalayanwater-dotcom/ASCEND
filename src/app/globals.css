@@ -1,0 +1,46 @@
+@import url('https://api.fontshare.com/v2/css?f[]=clash-display@200,300,400,500,600,700&display=swap');
+@import "tailwindcss";
+
+@theme inline {
+  --color-base-900: #050505;
+  --color-base-800: #0E0E0E;
+  --color-base-700: #171717;
+  
+  --color-war-primary: #FF3B3B;
+  --color-war-secondary: #B0B0B0;
+  --color-war-glow: rgba(255, 59, 59, 0.35);
+
+  --color-aura-primary: #9D6BFF;
+  --color-aura-secondary: #FFD369;
+  --color-aura-glow: rgba(157, 107, 255, 0.45);
+
+  --font-space: var(--font-space-grotesk), sans-serif;
+  --font-clash: 'Clash Display', sans-serif;
+}
+
+:root {
+  --background: #050505;
+  --foreground: #ededed;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-space);
+  overflow-x: hidden;
+}
+
+/* Custom Scrollbar for a premium feel */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+::-webkit-scrollbar-thumb {
+  background: #171717;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B0B0B0;
+}
