@@ -1,36 +1,96 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ⚔️ ASCEND: Tactical Human Optimization OS
 
-## Getting Started
+![ASCEND Banner](https://raw.githubusercontent.com/AdeshBhumihar/ASCEND/main/public/banner-placeholder.png) 
 
-First, run the development server:
+> **"Whenever righteousness declines and unrighteousness rises — I manifest myself."**  
+> — Bhagavad Gita 4.7
+
+---
+
+## ⚖️ COPYRIGHT & LICENSE WARNING
+
+**CRITICAL NOTICE:** This software, its source code, design assets, and logic are **solely developed by Adesh Bhumihar**. 
+
+This is a licensed product under **Adesh Bhumihar Projects**. All rights reserved. 
+
+- **Proprietary Software:** Any unauthorized copying, modification, distribution, or commercial use of this codebase without explicit written permission from the developer is strictly prohibited.
+- **Intellectual Property:** The "Neural Map" fatigue logic, "Maturity Metrics" psychological engine, and the specific "Tactical OS" aesthetic are protected intellectual properties.
+- **Enforcement:** Legal action will be pursued against any individual or entity found violating these terms.
+
+---
+
+## 🛰️ SYSTEM OVERVIEW
+
+**ASCEND** is not a generic tracker. It is a high-performance operating system designed to synchronize the three pillars of human dominance: **Physical Power**, **Psychological Maturity**, and **Operational Discipline**.
+
+Built with a premium, tactical aesthetic, ASCEND provides a "Command Center" view of your life, using advanced data visualization to monitor your evolution in real-time.
+
+---
+
+## 🛠️ CORE MODULES
+
+### 1. 🟥 THE WAR ROOM (Command Center)
+The mission-control for your daily operations.
+- **Tactical Missions:** Manage high-stakes tasks with XP-based rewards.
+- **Focus Score:** Real-time calculation of your deep-work intensity.
+- **Operational Metrics:** Live tracking of streaks, study hours, and performance data.
+
+### 2. 🦾 PHYSIQUE PROTOCOL (Body Diagnostics)
+An automated training engine that removes the guesswork from physical development.
+- **Auto-Rotation Engine:** A date-synchronized 6-day split (Upper/Lower/Arms) that cycles automatically.
+- **Neural Map:** A tactical heatmap visualization of muscle fatigue and recovery status.
+- **Sleep Diagnostics:** Circular sleep-score calculation based on circadian alignment and duration.
+- **Rest Day Transformation:** The UI intelligently adapts into a "Passive Recovery Mode" on the 7th day.
+
+### 3. 🧠 INNER STATE (Psychological Core)
+The most advanced module, designed for emotional intelligence and self-awareness.
+- **Neural Logging:** Log thoughts and frustrations for AI-driven pattern detection.
+- **Maturity Metrics:** Monitor Emotional Control, Resilience, and Validation Independence.
+- **Shloka Insights:** System generates wisdom from the Bhagavad Gita specifically mapped to your current psychological state.
+
+### 4. ⚡ EVOLUTION & AURA
+Visualization of your overall system synchronization.
+- **System Sync:** Logic that links your emotional state to your physical recovery (e.g., high stress elevates central fatigue).
+- **Aura Visualization:** Dynamic representation of your current "State of Being."
+
+---
+
+## 💻 TECHNOLOGY STACK
+
+- **Framework:** [Next.js 16 (Turbopack)](https://nextjs.org/)
+- **Styling:** Tailwind CSS (Tactical Design System)
+- **Animation:** Framer Motion (Cinematic UI/UX)
+- **Icons:** Lucide React
+- **Typography:** Clash Display (Premium Branding) & Noto Sans Devanagari
+
+---
+
+## 🚀 INSTALLATION
 
 ```bash
+# Clone the tactical core
+git clone https://github.com/AdeshBhumihar/ASCEND.git
+
+# Enter the directory
+cd ASCEND
+
+# Install dependencies
+npm install
+
+# Boot the system
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📞 CONTACT & LICENSING
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+For licensing inquiries or professional collaboration, contact:
 
-## Learn More
+**Developer:** Adesh Bhumihar  
+**Org:** Adesh Bhumihar Projects  
+**Status:** System Operational
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+> ### "Build the System. Become the Exception."
